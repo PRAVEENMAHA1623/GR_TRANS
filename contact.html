@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact GR Trans for bookings and enquiries. Ganeshan Rukmani Transport.">
+  <title>Contact Us | GR Trans</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-icon">🚌</span>
+        GR Trans
+      </a>
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="index.html#routes">Routes</a></li>
+          <li><a href="index.html#booking">Book Tickets</a></li>
+          <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <h1>Contact Us</h1>
+        <p>Get in touch for bookings, route enquiries, or feedback.</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="container contact-layout">
+        <aside class="contact-info">
+          <h2>Reach Out</h2>
+          <div class="info-item">
+            <div class="info-icon">🌐</div>
+            <div>
+              <h4>Website</h4>
+              <p><a href="https://www.grtrans.in/" target="_blank" rel="noopener noreferrer">www.grtrans.in</a></p>
+            </div>
+          </div>
+          <div class="info-item">
+            <div class="info-icon">🚌</div>
+            <div>
+              <h4>Services</h4>
+              <p>Coimbatore, Ernakulam, Bangalore, Hyderabad &amp; more</p>
+            </div>
+          </div>
+          <div class="info-item">
+            <div class="info-icon">🎫</div>
+            <div>
+              <h4>Online Booking</h4>
+              <p><a href="https://www.grtrans.in/" target="_blank" rel="noopener noreferrer">Book on GR Trans</a></p>
+            </div>
+          </div>
+          <div class="info-item">
+            <div class="info-icon">⏰</div>
+            <div>
+              <h4>Support Hours</h4>
+              <p>Monday – Sunday, 6:00 AM – 10:00 PM</p>
+            </div>
+          </div>
+        </aside>
+
+        <div class="contact-form-card">
+          <h2>Send an Enquiry</h2>
+          <div id="form-success" class="form-success" role="alert">
+            Thank you! Your enquiry has been received. We will get back to you shortly.
+          </div>
+          <form id="contact-form" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Full Name *</label>
+                <input type="text" id="name" name="name" placeholder="Enter your name" required>
+                <span class="form-error" data-for="name">Please enter your name.</span>
+              </div>
+              <div class="form-group">
+                <label for="mobile">Mobile Number *</label>
+                <input type="tel" id="mobile" name="mobile" placeholder="10-digit mobile number" required>
+                <span class="form-error" data-for="mobile">Please enter a valid 10-digit mobile number.</span>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="Enter your email">
+              <span class="form-error" data-for="email">Please enter a valid email address.</span>
+            </div>
+            <div class="form-group">
+              <label for="date">Travel Date *</label>
+              <input type="date" id="date" name="date" required>
+              <span class="form-error" data-for="date">Please select a travel date.</span>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="from">From *</label>
+                <select id="from" name="from" required>
+                  <option value="">Select city</option>
+                  <option value="Coimbatore">Coimbatore</option>
+                  <option value="Ernakulam">Ernakulam</option>
+                  <option value="Bangalore">Bangalore</option>
+                  <option value="Hyderabad">Hyderabad</option>
+                  <option value="Tirupur">Tirupur</option>
+                  <option value="Erode">Erode</option>
+                  <option value="Salem">Salem</option>
+                </select>
+                <span class="form-error" data-for="from">Please select departure city.</span>
+              </div>
+              <div class="form-group">
+                <label for="to">To *</label>
+                <select id="to" name="to" required>
+                  <option value="">Select city</option>
+                  <option value="Coimbatore">Coimbatore</option>
+                  <option value="Ernakulam">Ernakulam</option>
+                  <option value="Bangalore">Bangalore</option>
+                  <option value="Hyderabad">Hyderabad</option>
+                  <option value="Tirupur">Tirupur</option>
+                  <option value="Erode">Erode</option>
+                  <option value="Salem">Salem</option>
+                </select>
+                <span class="form-error" data-for="to">Please select destination city.</span>
+              </div>
+            </div>
+            <button type="submit" class="btn btn-primary">Submit Enquiry</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+            <span class="logo-icon">🚌</span>
+            GR Trans
+          </a>
+          <p>Travel smart, travel safe with GR Trans. Comfortable, affordable, and reliable bus services across South India.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="index.html#routes">Routes</a></li>
+            <li><a href="index.html#booking">Book Tickets</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="index.html#routes">Intercity Routes</a></li>
+            <li><a href="index.html#routes">Express Services</a></li>
+            <li><a href="index.html#booking">Online Booking</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Ganeshan Rukmani Transport. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+
+</html>
